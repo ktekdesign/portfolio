@@ -58,7 +58,7 @@
   },
   "overrides": {
     "@sendgrid/client": {
-      "axios": "^0.30.3"
+      "axios": "^0.32.0"
     }
   }
 }
