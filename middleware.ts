@@ -13,8 +13,8 @@ export function middleware(request: NextRequest) {
     base-uri 'self';
     default-src 'self' *.ktekdesign.com *.facebook.com *.google-analytics.com;
     script-src 'self' 'nonce-${nonce}' 'strict-dynamic' https: 'unsafe-inline'${
-      isDev ? " 'unsafe-eval' http:" : ""
-    };
+    isDev ? " 'unsafe-eval' http:" : ""
+  };
     style-src 'self' 'unsafe-inline';
     font-src 'self' data:;
     img-src 'self' blob: data: https:;

@@ -14,7 +14,10 @@ export default class MyDocument extends Document<Props> {
     const initialProps = await Document.getInitialProps(ctx)
     // Gerado pelo middleware.ts a cada requisição
     const nonce = ctx.req?.headers["x-nonce"]
-    return { ...initialProps, nonce: typeof nonce === "string" ? nonce : undefined }
+    return {
+      ...initialProps,
+      nonce: typeof nonce === "string" ? nonce : undefined,
+    }
   }
 
   render() {
