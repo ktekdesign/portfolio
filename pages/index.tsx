@@ -20,7 +20,7 @@ type Props = {
   funFacts: FunFact[]
 }
 
-export const getStaticProps: GetStaticProps<Props> = () => {
+export const getServerSideProps: GetStaticProps<Props> = () => {
   const services = getServices()
   const funFacts = getFunFacts()
 

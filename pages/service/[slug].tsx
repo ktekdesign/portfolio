@@ -7,13 +7,13 @@ import CtaArea from "../../components/Common/CtaArea"
 import Footer from "../../components/Layouts/Footer"
 import { Service } from "../../data/interfaces/Service"
 import { GetStaticProps } from "next"
-import { getService, getServicesRoutes } from "../../data/services"
+import { getService } from "../../data/services"
 
 type Props = {
   service: Service
 }
 
-export const getStaticProps: GetStaticProps<Props> = (ctx) => {
+export const getServerSideProps: GetStaticProps<Props> = (ctx) => {
   const slug = ctx?.params?.slug || ""
   const key = (Array.isArray(slug) ? slug[0] : slug).replaceAll("-", "_")
   const service = getService(key)
@@ -28,15 +28,6 @@ export const getStaticProps: GetStaticProps<Props> = (ctx) => {
     props: {
       service,
     },
-  }
-}
-
-export async function getStaticPaths() {
-  const paths = getServicesRoutes()
-
-  return {
-    paths,
-    fallback: true,
   }
 }
 

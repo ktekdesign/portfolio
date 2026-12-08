@@ -25,15 +25,7 @@ type Props = {
   pages: string[]
 }
 
-export async function getStaticPaths() {
-  const paths = pages.map((id) => ({ params: { id: [id] } }))
-
-  return {
-    paths,
-    fallback: true,
-  }
-}
-export const getStaticProps: GetStaticProps<Props> = (ctx) => {
+export const getServerSideProps: GetStaticProps<Props> = (ctx) => {
   const id = ctx?.params?.id || "1"
   const currentPage = parseInt(Array.isArray(id) ? id[0] : id)
   const end = currentPage * POSTS_PER_PAGE

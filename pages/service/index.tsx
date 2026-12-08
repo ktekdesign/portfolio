@@ -13,7 +13,7 @@ type Props = {
   services: Service[]
 }
 
-export const getStaticProps: GetStaticProps<Props> = () => {
+export const getServerSideProps: GetStaticProps<Props> = () => {
   const services = getServices()
 
   if (!services.length) {
