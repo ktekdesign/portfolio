@@ -6,17 +6,17 @@ Construído com Next.js 15 (Pages Router) e TypeScript, hospedado na Vercel: htt
 
 ## Stack
 
-| Área | Tecnologia |
-|---|---|
-| Framework | Next.js 15 (Pages Router), React 18, TypeScript 5 |
-| Estilos | Bootstrap, Sass/CSS globais em `styles/`, fonte Open Sans via `next/font` |
-| Animações | [AOS](https://github.com/michalsnik/aos) e animate.css |
-| Interface | Swiper (carrosséis), fslightbox (galeria), react-tabs, react-accessible-accordion |
-| Formulários | react-hook-form, SweetAlert2 (mensagens), SendGrid (envio de email) |
-| Analytics | Google Tag Manager (GA4) carregado com `next/script` |
-| Segurança | Content Security Policy com nonce por requisição (`middleware.ts`) |
-| Qualidade | ESLint, Prettier, Jest, husky (pre-commit) |
-| Hospedagem | Vercel |
+| Área        | Tecnologia                                                                        |
+| ----------- | --------------------------------------------------------------------------------- |
+| Framework   | Next.js 15 (Pages Router), React 18, TypeScript 5                                 |
+| Estilos     | Bootstrap, Sass/CSS globais em `styles/`, fonte Open Sans via `next/font`         |
+| Animações   | [AOS](https://github.com/michalsnik/aos) e animate.css                            |
+| Interface   | Swiper (carrosséis), fslightbox (galeria), react-tabs, react-accessible-accordion |
+| Formulários | react-hook-form, SweetAlert2 (mensagens), SendGrid (envio de email)               |
+| Analytics   | Google Tag Manager (GA4) carregado com `next/script`                              |
+| Segurança   | Content Security Policy com nonce por requisição (`middleware.ts`)                |
+| Qualidade   | ESLint, Prettier, Jest, husky (pre-commit)                                        |
+| Hospedagem  | Vercel                                                                            |
 
 ## Começando
 
@@ -33,13 +33,13 @@ O envio de emails usa o SendGrid. Para testar formulários localmente, crie um `
 
 ### Scripts
 
-| Comando | O que faz |
-|---|---|
-| `npm run dev` | Servidor de desenvolvimento com hot reload |
-| `npm run build` | Build de produção |
-| `npm start` | Sobe o build de produção localmente (use para testar a CSP) |
-| `npm run lint` | ESLint em todo o projeto (`next lint`) |
-| `npm test` | Testes com Jest |
+| Comando         | O que faz                                                   |
+| --------------- | ----------------------------------------------------------- |
+| `npm run dev`   | Servidor de desenvolvimento com hot reload                  |
+| `npm run build` | Build de produção                                           |
+| `npm start`     | Sobe o build de produção localmente (use para testar a CSP) |
+| `npm run lint`  | ESLint em todo o projeto (`next lint`)                      |
+| `npm test`      | Testes com Jest                                             |
 
 ## Estrutura
 
@@ -95,7 +95,9 @@ Os domínios de envio de dados (Google Analytics, GTM, Facebook) estão liberado
 As animações de entrada usam o AOS, inicializado em `pages/_app.tsx` com `AOS.init()`. Para animar um elemento:
 
 ```tsx
-<div data-aos="fade-up" data-aos-delay="100">...</div>
+<div data-aos="fade-up" data-aos-delay="100">
+  ...
+</div>
 ```
 
 Os elementos com `data-aos` começam invisíveis e só aparecem quando o JavaScript roda. **Se as animações pararem de funcionar em produção, o primeiro suspeito é a CSP bloqueando scripts:** confira o Console do navegador.
