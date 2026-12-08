@@ -1,6 +1,6 @@
 import React, { memo, useContext } from "react"
 import { Swiper, SwiperSlide } from "swiper/react"
-import { Pagination } from "swiper"
+import { Pagination } from "swiper/modules"
 import BlogPost from "../Post/BlogPost"
 import Heading from "./Heading"
 import Container from "./Container"
