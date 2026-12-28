@@ -20,7 +20,7 @@
     "axios": "^1.13.5",
     "fs": "^0.0.1-security",
     "fslightbox-react": "^1.7.2",
-    "html-react-parser": "^3.0.15",
+    "html-react-parser": "^6.1.15",
     "next": "^15.5.29",
     "react": "^18.2.0",
     "react-accessible-accordion": "^5.0.0",
